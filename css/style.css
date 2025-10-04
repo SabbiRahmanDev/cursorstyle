@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #8b0a0a;
+  color: #1f4e00;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  cursor: none;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+/* main small black circle */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10;
+  transition: transform 0.4s ease, background 0.3s ease;
+  mix-blend-mode: normal;
+}
+
+/* hover state */
+.cursor.active {
+  transform: scale(6);
+  background: #ffffff; /* pure green */
+  mix-blend-mode: difference; /* makes text white inside */
+}
